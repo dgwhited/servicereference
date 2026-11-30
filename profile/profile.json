@@ -66,6 +66,26 @@
       }
     },
     {
+      "Name": "BatchGetIntentForProfile",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "BatchGetProfile",
       "Annotations": {
         "Properties": {
@@ -591,6 +611,26 @@
       }
     },
     {
+      "Name": "DeleteIntentDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteProfile",
       "Annotations": {
         "Properties": {
@@ -1053,6 +1093,26 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "GetIntentDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1737,6 +1797,21 @@
       }
     },
     {
+      "Name": "ListIntentTypes",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListObjectTypeAttributeValues",
       "Annotations": {
         "Properties": {
@@ -2054,6 +2129,9 @@
           "Name": "integrations"
         },
         {
+          "Name": "intents"
+        },
+        {
           "Name": "layouts"
         },
         {
@@ -2188,6 +2266,30 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "PutIntentDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents",
+          "ConditionKeys": [
+            "aws:RequestTag/${TagKey}",
+            "aws:TagKeys"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2400,6 +2502,9 @@
           "Name": "integrations"
         },
         {
+          "Name": "intents"
+        },
+        {
           "Name": "layouts"
         },
         {
@@ -2455,6 +2560,9 @@
         },
         {
           "Name": "integrations"
+        },
+        {
+          "Name": "intents"
         },
         {
           "Name": "layouts"
@@ -4573,6 +4681,15 @@
       "Name": "integrations",
       "ARNFormats": [
         "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/integrations/${Uri}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "intents",
+      "ARNFormats": [
+        "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/intents/${IntentDomain}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"

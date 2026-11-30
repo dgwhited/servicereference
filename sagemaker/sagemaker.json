@@ -56,6 +56,26 @@
       }
     },
     {
+      "Name": "AddCandidate",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AddInferenceGateway",
       "Annotations": {
         "Properties": {
@@ -214,6 +234,9 @@
           "Name": "labeling-job"
         },
         {
+          "Name": "leaderboard"
+        },
+        {
           "Name": "mlflow-app"
         },
         {
@@ -230,6 +253,9 @@
         },
         {
           "Name": "model-explainability-job-definition"
+        },
+        {
+          "Name": "model-monitor-config"
         },
         {
           "Name": "model-package",
@@ -1106,6 +1132,29 @@
       }
     },
     {
+      "Name": "CreateConversation",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateDataQualityJobDefinition",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -1786,6 +1835,30 @@
       }
     },
     {
+      "Name": "CreateLeaderboard",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateLineageGroupPolicy",
       "Annotations": {
         "Properties": {
@@ -1988,6 +2061,30 @@
       "Resources": [
         {
           "Name": "model-explainability-job-definition"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateModelMonitorConfig",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "model-monitor-config"
         }
       ],
       "SupportedBy": {
@@ -2991,6 +3088,26 @@
       }
     },
     {
+      "Name": "DeleteCandidate",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteCluster",
       "Annotations": {
         "Properties": {
@@ -3133,6 +3250,29 @@
       "Resources": [
         {
           "Name": "context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteConversation",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
         }
       ],
       "SupportedBy": {
@@ -3648,6 +3788,26 @@
       }
     },
     {
+      "Name": "DeleteLeaderboard",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteLineageGroupPolicy",
       "Annotations": {
         "Properties": {
@@ -3785,6 +3945,26 @@
       "Resources": [
         {
           "Name": "model-explainability-job-definition"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteModelMonitorConfig",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "model-monitor-config"
         }
       ],
       "SupportedBy": {
@@ -4267,6 +4447,9 @@
           "Name": "labeling-job"
         },
         {
+          "Name": "leaderboard"
+        },
+        {
           "Name": "mlflow-app"
         },
         {
@@ -4283,6 +4466,9 @@
         },
         {
           "Name": "model-explainability-job-definition"
+        },
+        {
+          "Name": "model-monitor-config"
         },
         {
           "Name": "model-package",
@@ -6476,6 +6662,49 @@
       }
     },
     {
+      "Name": "GetAgentSession",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetCandidate",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetCapacityReservationUsage",
       "Annotations": {
         "Properties": {
@@ -6489,6 +6718,29 @@
       "Resources": [
         {
           "Name": "sm-capacity-reservation"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetConversation",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
         }
       ],
       "SupportedBy": {
@@ -6578,6 +6830,26 @@
       }
     },
     {
+      "Name": "GetLeaderboard",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetLineageGroupPolicy",
       "Annotations": {
         "Properties": {
@@ -6588,6 +6860,46 @@
           "IsWrite": false
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetModelMonitorConfig",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "model-monitor-config"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetModelMonitorExecution",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "model-monitor-config"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -6766,6 +7078,29 @@
         },
         {
           "Name": "hub-content"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "InvokeAgent",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
         }
       ],
       "SupportedBy": {
@@ -7113,6 +7448,26 @@
       }
     },
     {
+      "Name": "ListCandidates",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "leaderboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListCandidatesForAutoMLJob",
       "Annotations": {
         "Properties": {
@@ -7308,6 +7663,21 @@
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListConversations",
+      "Annotations": {
+        "Properties": {
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -7824,6 +8194,21 @@
       }
     },
     {
+      "Name": "ListLeaderboards",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListLineageGroups",
       "Annotations": {
         "Properties": {
@@ -7972,6 +8357,41 @@
           "IsWrite": false
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListModelMonitorConfigs",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListModelMonitorExecutions",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "model-monitor-config"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -8593,6 +9013,9 @@
           "Name": "labeling-job"
         },
         {
+          "Name": "leaderboard"
+        },
+        {
           "Name": "mlflow-app"
         },
         {
@@ -8609,6 +9032,9 @@
         },
         {
           "Name": "model-explainability-job-definition"
+        },
+        {
+          "Name": "model-monitor-config"
         },
         {
           "Name": "model-package",
@@ -8865,6 +9291,48 @@
           "IsWrite": false
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "MoveClusterNodesFrom",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "MoveClusterNodesTo",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -9259,6 +9727,52 @@
       "Resources": [
         {
           "Name": "shared-model-event"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "SendTurnAction",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartAgentSession",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
         }
       ],
       "SupportedBy": {
@@ -9954,6 +10468,29 @@
       }
     },
     {
+      "Name": "UpdateAgentSession",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateAppImageConfig",
       "Annotations": {
         "Properties": {
@@ -10169,6 +10706,29 @@
       "Resources": [
         {
           "Name": "context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateConversation",
+      "ActionConditionKeys": [
+        "sagemaker:AgentType"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "user-profile"
         }
       ],
       "SupportedBy": {
@@ -10631,6 +11191,26 @@
       "Resources": [
         {
           "Name": "model-card"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateModelMonitorConfig",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "model-monitor-config"
         }
       ],
       "SupportedBy": {
@@ -11125,6 +11705,12 @@
       "Name": "sagemaker:AcceleratorTypes",
       "Types": [
         "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "sagemaker:AgentType",
+      "Types": [
+        "String"
       ]
     },
     {
@@ -17997,6 +18583,14 @@
         {
           "Name": "BatchDeleteClusterNodes",
           "Service": "sagemaker"
+        },
+        {
+          "Name": "MoveClusterNodesFrom",
+          "Service": "sagemaker"
+        },
+        {
+          "Name": "MoveClusterNodesTo",
+          "Service": "sagemaker"
         }
       ],
       "SDK": [
@@ -20058,6 +20652,16 @@
       ]
     },
     {
+      "Name": "leaderboard",
+      "ARNFormats": [
+        "arn:${Partition}:sagemaker:${Region}:${Account}:leaderboard/${LeaderboardName}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "sagemaker:ResourceTag/${TagKey}"
+      ]
+    },
+    {
       "Name": "lineage-group",
       "ARNFormats": [
         "arn:${Partition}:sagemaker:${Region}:${Account}:lineage-group/${LineageGroupName}"
@@ -20127,6 +20731,16 @@
       "Name": "model-explainability-job-definition",
       "ARNFormats": [
         "arn:${Partition}:sagemaker:${Region}:${Account}:model-explainability-job-definition/${ModelExplainabilityJobDefinitionName}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "sagemaker:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "model-monitor-config",
+      "ARNFormats": [
+        "arn:${Partition}:sagemaker:${Region}:${Account}:model-monitor-config/${ModelMonitorConfigName}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}",
