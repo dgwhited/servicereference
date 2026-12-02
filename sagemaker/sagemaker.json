@@ -59,6 +59,7 @@
       "Name": "AddCandidate",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2076,6 +2077,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3091,6 +3093,7 @@
       "Name": "DeleteCandidate",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3791,6 +3794,7 @@
       "Name": "DeleteLeaderboard",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3956,6 +3960,7 @@
       "Name": "DeleteModelMonitorConfig",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -6688,6 +6693,7 @@
       "Name": "GetCandidate",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -6833,6 +6839,7 @@
       "Name": "GetLeaderboard",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -6869,6 +6876,7 @@
       "Name": "GetModelMonitorConfig",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -6889,6 +6897,7 @@
       "Name": "GetModelMonitorExecution",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -7451,6 +7460,7 @@
       "Name": "ListCandidates",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -8197,6 +8207,7 @@
       "Name": "ListLeaderboards",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -8366,6 +8377,7 @@
       "Name": "ListModelMonitorConfigs",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -8381,6 +8393,7 @@
       "Name": "ListModelMonitorExecutions",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -11202,6 +11215,7 @@
       "Name": "UpdateModelMonitorConfig",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -12123,6 +12137,22 @@
         {
           "Name": "sagemaker",
           "Method": "add_association",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AddCandidate",
+      "AuthorizedActions": [
+        {
+          "Name": "AddCandidate",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "add_candidate",
           "Package": "Boto3"
         }
       ]
@@ -13351,6 +13381,16 @@
       ]
     },
     {
+      "Name": "CreateLeaderboard",
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "create_leaderboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateMlflowApp",
       "AuthorizedActions": [
         {
@@ -13527,6 +13567,35 @@
         {
           "Name": "sagemaker",
           "Method": "create_model_explainability_job_definition",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateModelMonitorConfig",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTags",
+          "Service": "sagemaker"
+        },
+        {
+          "Name": "CreateModelMonitorConfig",
+          "Service": "sagemaker"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "sagemaker.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "create_model_monitor_config",
           "Package": "Boto3"
         }
       ]
@@ -14317,6 +14386,22 @@
       ]
     },
     {
+      "Name": "DeleteCandidate",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteCandidate",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "delete_candidate",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteCluster",
       "AuthorizedActions": [
         {
@@ -14795,6 +14880,22 @@
       ]
     },
     {
+      "Name": "DeleteLeaderboard",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteLeaderboard",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "delete_leaderboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteMlflowApp",
       "AuthorizedActions": [
         {
@@ -14886,6 +14987,22 @@
         {
           "Name": "sagemaker",
           "Method": "delete_model_explainability_job_definition",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteModelMonitorConfig",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteModelMonitorConfig",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "delete_model_monitor_config",
           "Package": "Boto3"
         }
       ]
@@ -16695,6 +16812,22 @@
       ]
     },
     {
+      "Name": "GetCandidate",
+      "AuthorizedActions": [
+        {
+          "Name": "GetCandidate",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "get_candidate",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetCapacityReservationUsage",
       "AuthorizedActions": [
         {
@@ -16757,6 +16890,22 @@
       ]
     },
     {
+      "Name": "GetLeaderboard",
+      "AuthorizedActions": [
+        {
+          "Name": "GetLeaderboard",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "get_leaderboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetLineageGroupPolicy",
       "AuthorizedActions": [
         {
@@ -16768,6 +16917,38 @@
         {
           "Name": "sagemaker",
           "Method": "get_lineage_group_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetModelMonitorConfig",
+      "AuthorizedActions": [
+        {
+          "Name": "GetModelMonitorConfig",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "get_model_monitor_config",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetModelMonitorExecution",
+      "AuthorizedActions": [
+        {
+          "Name": "GetModelMonitorExecution",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "get_model_monitor_execution",
           "Package": "Boto3"
         }
       ]
@@ -17181,6 +17362,22 @@
         {
           "Name": "sagemaker",
           "Method": "list_auto_ml_jobs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListCandidates",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCandidates",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "list_candidates",
           "Package": "Boto3"
         }
       ]
@@ -17844,6 +18041,22 @@
       ]
     },
     {
+      "Name": "ListLeaderboards",
+      "AuthorizedActions": [
+        {
+          "Name": "ListLeaderboards",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "list_leaderboards",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListLineageGroups",
       "AuthorizedActions": [
         {
@@ -17983,6 +18196,38 @@
         {
           "Name": "sagemaker",
           "Method": "list_model_metadata",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListModelMonitorConfigs",
+      "AuthorizedActions": [
+        {
+          "Name": "ListModelMonitorConfigs",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "list_model_monitor_configs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListModelMonitorExecutions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListModelMonitorExecutions",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "list_model_monitor_executions",
           "Package": "Boto3"
         }
       ]
@@ -19867,6 +20112,31 @@
         {
           "Name": "sagemaker",
           "Method": "update_model_card",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateModelMonitorConfig",
+      "AuthorizedActions": [
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "sagemaker.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "UpdateModelMonitorConfig",
+          "Service": "sagemaker"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "update_model_monitor_config",
           "Package": "Boto3"
         }
       ]

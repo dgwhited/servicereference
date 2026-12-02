@@ -69,6 +69,7 @@
       "Name": "BatchGetIntentForProfile",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -614,6 +615,7 @@
       "Name": "DeleteIntentDefinition",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1099,6 +1101,7 @@
       "Name": "GetIntentDefinition",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1800,6 +1803,7 @@
       "Name": "ListIntentTypes",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2272,6 +2276,7 @@
       "Name": "PutIntentDefinition",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2785,6 +2790,22 @@
       ]
     },
     {
+      "Name": "BatchGetIntentForProfile",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetIntentForProfile",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "batch_get_intent_for_profile",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "BatchGetProfile",
       "AuthorizedActions": [
         {
@@ -3201,6 +3222,22 @@
       ]
     },
     {
+      "Name": "DeleteIntentDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteIntentDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "delete_intent_definition",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteProfile",
       "AuthorizedActions": [
         {
@@ -3548,6 +3585,22 @@
         {
           "Name": "customer-profiles",
           "Method": "get_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetIntentDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "GetIntentDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "get_intent_definition",
           "Package": "Boto3"
         }
       ]
@@ -4033,6 +4086,22 @@
       ]
     },
     {
+      "Name": "ListIntentTypes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListIntentTypes",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "list_intent_types",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListObjectTypeAttributeValues",
       "AuthorizedActions": [
         {
@@ -4356,6 +4425,26 @@
         {
           "Name": "customer-profiles",
           "Method": "put_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutIntentDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "PutIntentDefinition",
+          "Service": "profile"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "put_intent_definition",
           "Package": "Boto3"
         }
       ]
