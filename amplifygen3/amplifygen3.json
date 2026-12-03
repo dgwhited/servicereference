@@ -6,6 +6,7 @@
       "Name": "AcceptForkPullRequestDeployment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -461,6 +462,7 @@
       "Name": "DeleteGitConnection",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1707,6 +1709,7 @@
       "Name": "UpdateAccessControl",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1873,6 +1876,12 @@
   "Operations": [
     {
       "Name": "AcceptForkPullRequestDeployment",
+      "AuthorizedActions": [
+        {
+          "Name": "AcceptForkPullRequestDeployment",
+          "Service": "amplifygen3"
+        }
+      ],
       "SDK": [
         {
           "Name": "amplifygen3",
@@ -2200,6 +2209,12 @@
     },
     {
       "Name": "DeleteGitConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteGitConnection",
+          "Service": "amplifygen3"
+        }
+      ],
       "SDK": [
         {
           "Name": "amplifygen3",
@@ -3116,6 +3131,12 @@
     },
     {
       "Name": "UpdateAccessControl",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAccessControl",
+          "Service": "amplifygen3"
+        }
+      ],
       "SDK": [
         {
           "Name": "amplifygen3",
