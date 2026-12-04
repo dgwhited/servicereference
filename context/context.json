@@ -1169,6 +1169,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2153,6 +2154,24 @@
     },
     {
       "Name": "StartOntologyInduction",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateOntology",
+          "Service": "context"
+        },
+        {
+          "Name": "GetOntology",
+          "Service": "context"
+        },
+        {
+          "Name": "StartOntologyInduction",
+          "Service": "context"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
       "SDK": [
         {
           "Name": "context",
