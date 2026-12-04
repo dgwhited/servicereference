@@ -819,8 +819,7 @@
     {
       "Name": "CreateTenantResourceAssociation",
       "ActionConditionKeys": [
-        "aws:RequestTag/${TagKey}",
-        "aws:TagKeys",
+        "aws:ResourceTag/${TagKey}",
         "ses:ApiVersion"
       ],
       "Annotations": {
@@ -3483,6 +3482,9 @@
           "Name": "mailmanager-traffic-policy"
         },
         {
+          "Name": "multi-region-endpoint"
+        },
+        {
           "Name": "template"
         },
         {
@@ -4816,6 +4818,9 @@
           "Name": "mailmanager-traffic-policy"
         },
         {
+          "Name": "multi-region-endpoint"
+        },
+        {
           "Name": "template"
         },
         {
@@ -4927,6 +4932,9 @@
         },
         {
           "Name": "mailmanager-traffic-policy"
+        },
+        {
+          "Name": "multi-region-endpoint"
         },
         {
           "Name": "template"
@@ -9853,6 +9861,9 @@
       "Name": "multi-region-endpoint",
       "ARNFormats": [
         "arn:${Partition}:ses:${Region}:${Account}:multi-region-endpoint/${EndpointName}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
       ]
     },
     {
